@@ -1,4 +1,14 @@
+<p align="center">
+  <img alt="macOS" src="https://img.shields.io/badge/macOS-14.2%2B-000000?logo=apple&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white">
+  <img alt="Git LFS" src="https://img.shields.io/badge/Git-LFS-F64935?logo=gitlfs&logoColor=white">
+  <img alt="GitHub stars" src="https://img.shields.io/github/stars/binhanchen25-arch/Tools-for-slacking-off-during-meetings">
+  <img alt="GitHub forks" src="https://img.shields.io/github/forks/binhanchen25-arch/Tools-for-slacking-off-during-meetings">
+</p>
+
 # hymy · Mac 实时字幕
+
+[English](README_EN.md)
 
 在 macOS 上实时采集系统正在播放的音频，并用内置的 Zipformer 模型离线转写成字幕，以浮动窗口展示。开会时开启「静音采集」，可以无声地看到正在播放内容的文字，识别历史保存在本机。
 
